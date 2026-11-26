@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Dragon Lair — Alandy Duverge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Alandy Duverge</a>
+      <nav class="nav"><a href="../index.html#entries">All entries</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="entry-hero">
+      <a class="back" href="../index.html#entries">← Back to portfolio</a>
+      <span class="tile-num">Entry 3</span>
+      <h1>Book Catalog/Rating App “Book Dragon Lair”</h1>
+
+      <div class="project-link">
+        <span class="label">See it:</span>
+        <a class="url" href="https://alacastd.github.io/Book-Dragon-Lair/" target="_blank" rel="noopener">https://alacastd.github.io/Book-Dragon-Lair/</a>
+        <a class="btn" href="https://alacastd.github.io/Book-Dragon-Lair/" target="_blank" rel="noopener">Open project</a>
+      </div>
+
+      <figure class="visual">
+        <iframe src="https://alacastd.github.io/Book-Dragon-Lair/" title="Live preview of the Book Dragon Lair app" loading="lazy"></iframe>
+        <figcaption>Live preview of the Book Dragon Lair web app. If it doesn’t load, use the project link above.</figcaption>
+      </figure>
+    </section>
+
+    <section class="entry-section">
+      <h2>Summary</h2>
+      <p>My third portfolio build is a phone app I created for my book collecting hobby.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>The Problem</h2>
+      <p>I have an extensive collection of books that continues to grow but I do not have a proper inventory of what books I have and what books I have read. Having a catalog of my book collection would be helpful in knowing what books I should not buy (I have had a few instances of double purchases now) and it is also helpful for any insurance purposes since my collection contains many special editions.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What I Built</h2>
+      <p>In order to solve the problem above, I created an app (and a webpage for anyone who wants to access and create their own) for my phone that allows me to create a digital inventory of my books. The app allows me to scan or manually type in my book’s ISBN and once connected to the internet, the app searches on open source sites for the information of the book and populates it in the app. The app also then allows for the user to download a spreadsheet of the information. In addition to cataloging what books the user has, I added in a rating and Read/To Be Read options to also keep track of what I have read and how I liked the books.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>How I Tested it</h2>
+      <p>I tested the app personally continuously over four days as well as shared the website link with various friends and classmates to get their feedback on what worked and what did not for them. I kept track of each change I wanted to see and what those testing recommended or saw as issues.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What I Changed</h2>
+      <p>I created the app so that it could function and the user could still input information even if the user was not connected to the internet, needing to connect only when the user added a new book by scanning/typing in the ISBN. However, I had no way of knowing whether the app was actually connected to the internet based on a person’s service so I added in an offline/online toggle for the user to set it up. However, I was still running into the issue where some books just said, PENDING while waiting for internet connectivity when I knew there was internet connectivity. I had to find the reason why and update the app to make sure if a book did not appear it started it could not find instead of saying PENDING the entire time. I also added in three different background options for the user, included search by book title, and made sure to allow the Read finished by date to be changeable instead of setting the finished date to the day the user clicks Read.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>Limits and Supervision</h2>
+      <p>The tool has many limits still, it does not allow for search by author and since it pulls from only two open source sites with book information, it may not have every version available for a book, nor may it have the correct covers that match the version of book a user has but the app does allow for the user to change the cover image to their version. The app also has very limited filtering options when searching within a user’s catalog at the moment focusing only on Title, Author, Rating, and whether it has been Read or To Be Read.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What this Shows</h2>
+      <p>This app shows my ability to work within Claude Code and create a toll specifically catered to a need I have. It also shows my ability to test, receive feedback from multiple users, and implement the recommended changes to improve the functionality of the app.</p>
+    </section>
+
+    <nav class="entry-nav">
+      <a href="side-letter-mfn-tracker.html">← Entry 2</a>
+      <a href="../index.html#entries">All entries →</a>
+    </nav>
+  </main>
+
+  <footer><div class="wrap">© Alandy Duverge · AI &amp; the Practice of Law Portfolio</div></footer>
+</body>
+</html>

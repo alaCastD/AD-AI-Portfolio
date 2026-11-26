@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Side Letter and MFN Tracker Assistant — Alandy Duverge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Alandy Duverge</a>
+      <nav class="nav"><a href="../index.html#entries">All entries</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="entry-hero">
+      <a class="back" href="../index.html#entries">← Back to portfolio</a>
+      <span class="tile-num">Entry 2</span>
+      <h1>Side Letter and MFN (Most Favored Nations) Tracker Assistant</h1>
+
+      <div class="project-link">
+        <span class="label">See it:</span>
+        <a class="url" href="https://claude.ai/artifact/Qdk6Eqm1Zygk4oUCUmwHFx" target="_blank" rel="noopener">https://claude.ai/artifact/Qdk6Eqm1Zygk4oUCUmwHFx</a>
+        <a class="btn" href="https://claude.ai/artifact/Qdk6Eqm1Zygk4oUCUmwHFx" target="_blank" rel="noopener">Open project</a>
+      </div>
+
+      <figure class="visual">
+        <img src="../assets/entry2-side-letter-tracker.png" alt="Screenshot of the Side Letter Tracker showing promises by investor, with filters for investor, category, attorney review and search, and a table of promises for one investor.">
+        <figcaption>The Side Letter Tracker’s “Promises by investor” view.</figcaption>
+      </figure>
+    </section>
+
+    <section class="entry-section">
+      <h2>Summary</h2>
+      <p>My second portfolio build is an investment funds, client-focused tool to help keep track of all the different investor promises in Side Letters created per fund.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>The Problem</h2>
+      <p>Funds can end up producing and signing hundreds of side letters for the different investors in the funds. The side letters could promise fee discounts, extra reports, or the right to skip certain deals and after closing a fund, attorneys compile a summary of all the terms by hand to send to investors, keep track of who was promised what, and keep track of who may elect what promise based on the Most Favored Nations clause. It is a very time consuming task and could result in errors if not properly reviewed.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What I Built</h2>
+      <p>In order to solve the problem above, I created a tool that allows an attorney to upload the main LPA into the instructions and then continuously add new side letters related to the fund’s overall LPA. The tool reviews each side letter and pulls the promises into a spreadsheet with the following columns:</p>
+      <ul>
+        <li>Investor Name</li>
+        <li>Commitment Amount</li>
+        <li>Promise</li>
+        <li>Category</li>
+        <li>MFN Status</li>
+        <li>Attorney Review</li>
+        <li>Review Note</li>
+        <li>Section (Found in)</li>
+        <li>Page (Found on)</li>
+      </ul>
+    </section>
+
+    <section class="entry-section">
+      <h2>How I Tested it</h2>
+      <p>I had Claude produce a fake LPA, and a number of different side letters with some errors to test whether or not the tool would flag the issues for review or say a document is not the proper document for the tool. I added in a fake PPM to test whether or not it would pull promises/terms from the PPM and flag the document as something other than a side letter.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What I Changed</h2>
+      <p>My initial test run showed the tool pulling general/boilerplate promises from the side letters into the spreadsheet. I made sure to update the instructions to make sure the tool did not include those terms. One of the side letters contained all ambiguous terms, and the tool did not flag them all, so I updated the instructions to have the tool flag any ambiguous terms that may require attorney review, adding two additional columns for attorneys using the tool to use for first pass reviews.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>Limits and Supervision</h2>
+      <p>The tool’s only purpose is to scan the side letters and pull out to list any promises per investor in the side letter. It is not a tool to analyze the pros and cons of promises nor to provide recommendations for improvement on side letters. It will flag what may seem out of place or what needs more review but it will not do drafting. Anyone using the tool must always double check the information is correct.</p>
+    </section>
+
+    <section class="entry-section">
+      <h2>What this Shows</h2>
+      <p>This tool shows my ability to take time consuming tasks and decrease the time it takes to produce the original master document and continue to update it. This tool will streamline the compilation of the promises and put it into an accessible tool for both attorneys working on the fund and the client reviewing what promises have been made for the fund and what each investor is expecting.</p>
+    </section>
+
+    <nav class="entry-nav">
+      <a href="investment-fundamentals.html">← Entry 1</a>
+      <a href="book-dragon-lair.html">Next: Entry 3 →</a>
+    </nav>
+  </main>
+
+  <footer><div class="wrap">© Alandy Duverge · AI &amp; the Practice of Law Portfolio</div></footer>
+</body>
+</html>
