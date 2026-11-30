@@ -284,3 +284,118 @@ footer { text-align: center; padding: 30px 0 40px; color: var(--ink-soft); font-
   .cta-actions { margin-left: 0; }
   .glance { margin-top: -20px; }
 }
+
+/* =====================================================
+   Whimsy layer — playful touches, kept professional
+   ===================================================== */
+h1, h2, h3, .brand, .section-title, .tile h3, .entry-section h2, .cta h2 {
+  font-family: "Fredoka", "Nunito", system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+
+/* little leaf before the brand name */
+.brand { display: inline-flex; align-items: center; gap: 8px; }
+.brand::before {
+  content: ""; width: 18px; height: 18px; flex: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C5 6 3.5 13 6.5 21 14 18.5 17.5 11 12 2Z' fill='%23a8c3a0'/%3E%3C/svg%3E") center/contain no-repeat;
+  transform: rotate(-20deg);
+}
+
+/* hand-drawn squiggle under section titles */
+.section-title, .entry-hero h1 { position: relative; padding-bottom: 10px; }
+.section-title::after, .entry-hero h1::after {
+  content: ""; position: absolute; left: 0; bottom: -2px; width: 120px; height: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12'%3E%3Cpath d='M2 7 C 12 1, 22 11, 32 6 S 52 1, 62 6 S 82 11, 92 6 S 112 1, 118 6' fill='none' stroke='%239fc9dd' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") left center/contain no-repeat;
+}
+.section-sub { margin-top: 14px; }
+
+/* drifting leaves in the hero */
+.leaves { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.leaf { position: absolute; width: 48px; height: 48px; opacity: 0.9; }
+.l1 { top: 8%;  left: 3%;  width: 54px; height: 54px; animation: drift 9s ease-in-out infinite; }
+.l2 { top: 22%; right: 4%; width: 44px; height: 44px; animation: drift 11s ease-in-out -3s infinite; }
+.l3 { top: 60%; left: 2%;  width: 40px; height: 40px; animation: drift 10s ease-in-out -6s infinite; }
+.l4 { top: 70%; right: 3%; width: 52px; height: 52px; animation: drift 12s ease-in-out -2s infinite; }
+.l5 { top: 3%;  left: 46%; width: 32px; height: 32px; animation: drift 13s ease-in-out -8s infinite; }
+.l6 { top: 46%; right: 1.5%; width: 36px; height: 36px; animation: drift 10s ease-in-out -4s infinite; }
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) rotate(-10deg); }
+  50%      { transform: translate(10px, 14px) rotate(14deg); }
+}
+
+/* waves gently rolling */
+.waves path { animation: roll 8s ease-in-out infinite; transform-origin: center; }
+.waves path + path { animation-duration: 11s; animation-direction: reverse; }
+@keyframes roll {
+  0%, 100% { transform: translateX(0) scaleY(1); }
+  50%      { transform: translateX(-18px) scaleY(1.08); }
+}
+
+/* avatar with a sprout */
+.avatar { position: relative; }
+.sprout { position: absolute; width: 46px; height: 46px; top: -26px; right: 12px; transform: rotate(12deg); }
+
+/* playful tiles */
+.tile:hover, .tile:focus-visible { transform: translateY(-6px) rotate(-0.6deg); }
+.tile:nth-child(2):hover, .tile:nth-child(2):focus-visible { transform: translateY(-6px) rotate(0.6deg); }
+.t1 .tile-art circle { animation: bob 5s ease-in-out infinite; }
+.t2 .tile-art polygon { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .5s ease; }
+.t2:hover .tile-art polygon { transform: rotate(-3deg); }
+.t2:hover .tile-art polygon:nth-child(even) { transform: rotate(3deg); }
+.dragon { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 4s ease-in-out infinite; }
+.t3:hover .dragon { animation: hop .6s ease-in-out 2; }
+.sparkles path { animation: twinkle 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.sparkles path + path { animation-delay: -1.5s; }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03, 0.98); } }
+@keyframes hop { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes twinkle { 0%,100% { opacity: .3; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.1); } }
+
+.tile-more { display: inline-block; transition: transform .2s ease; }
+.tile:hover .tile-more { transform: translateX(4px); }
+
+/* principle cards wiggle their icon */
+.principle { transition: transform .2s ease, box-shadow .2s ease; }
+.principle:hover { transform: translateY(-4px) rotate(-0.5deg); box-shadow: 0 12px 28px rgba(79,111,90,0.12); }
+.principle:nth-child(even):hover { transform: translateY(-4px) rotate(0.5deg); }
+.principle:hover .principle-icon { animation: wiggle .5s ease-in-out; }
+@keyframes wiggle { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-12deg); } 60% { transform: rotate(10deg); } }
+
+/* tags feel like pebbles */
+.tags li { border-radius: 12px 14px 11px 15px; }
+
+/* contact card birds */
+.cta { position: relative; overflow: hidden; }
+.birds { position: absolute; top: 14px; right: 26px; width: 110px; height: 46px; fill: none; stroke: #4f6f5a; stroke-width: 2; stroke-linecap: round; opacity: .45; animation: bob 6s ease-in-out infinite; }
+
+/* entry pages: leaf beside each subheading */
+.entry-section h2 { display: flex; align-items: center; gap: 10px; }
+.entry-section h2::before {
+  content: ""; width: 20px; height: 20px; flex: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C5 6 3.5 13 6.5 21 14 18.5 17.5 11 12 2Z' fill='%23a8c3a0'/%3E%3Cpath d='M12 5.5C10 10 8.5 14.5 6.8 20' stroke='%23fbf8f2' stroke-width='1.4' fill='none'/%3E%3C/svg%3E") center/contain no-repeat;
+  transform: rotate(-15deg);
+}
+.entry-section:nth-of-type(even) h2::before { filter: hue-rotate(60deg) saturate(1.2); }
+.entry-section { transition: transform .2s ease; }
+.entry-section:hover { transform: translateX(3px); }
+.back { display: inline-block; transition: transform .2s ease; }
+.back:hover { transform: translateX(-4px); }
+
+/* forest footer */
+.forest-footer { padding: 0; margin-top: 30px; }
+.treeline { display: block; width: 100%; height: 70px; }
+.footer-inner { background: #dbe8d4; padding: 22px 0 30px; color: var(--forest); }
+.footer-inner p { margin: 0; }
+.footer-tag { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 500; font-size: 1.05rem; margin-bottom: 4px !important; }
+
+@media (max-width: 720px) {
+  .leaf { opacity: .45; }
+  .l5, .l6 { display: none; }
+  .birds { width: 80px; right: 14px; }
+  .sprout { width: 36px; height: 36px; top: -18px; right: 4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
