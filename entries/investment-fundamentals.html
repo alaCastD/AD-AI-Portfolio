@@ -30,7 +30,8 @@
       </div>
 
       <figure class="visual">
-        <div class="visual-placeholder">
+        <img src="../assets/entry1-weekly-brief.png" alt="Screenshot of a weekly Investment FUNDamentals briefing" onerror="this.closest('figure').classList.add('missing')">
+        <div class="visual-placeholder fallback">
           <svg viewBox="0 0 900 330" role="img" aria-label="Illustration of the weekly briefing and its four focus areas">
             <path d="M0,250 C150,220 300,280 450,250 C600,220 750,280 900,250 L900,330 L0,330Z" fill="#cdebe3"/>
             <path d="M0,285 C160,260 320,310 480,285 C640,262 780,305 900,282 L900,330 L0,330Z" fill="#fbf8f2" opacity="0.6"/>
@@ -43,8 +44,16 @@
             </g>
           </svg>
         </div>
-        <figcaption>Illustration of the briefing’s four focus areas. Open the project link above to view the live briefing.</figcaption>
+        <figcaption class="fallback">Screenshot coming soon. Open the project link above to view the live briefing.</figcaption>
+        <figcaption class="with-img">A sample weekly briefing.</figcaption>
       </figure>
+
+      <section class="glance" aria-label="At a glance">
+        <div class="glance-item"><span class="glance-label">Tools used</span><span class="glance-value">Claude scheduled tasks · web search</span></div>
+        <div class="glance-item"><span class="glance-label">Skills shown</span><span class="glance-value">Research automation · prompt design · source verification</span></div>
+        <div class="glance-item"><span class="glance-label">Testing &amp; accuracy</span><span class="glance-value">15 of 15 items fully supported by their linked sources over a 5-day review</span></div>
+        <div class="glance-item todo"><span class="glance-label">Time saved</span><span class="glance-value">[Add estimate — e.g., ~X hours/week of manual news review → ~Y minutes]</span></div>
+      </section>
     </section>
 
     <section class="entry-section">
@@ -61,23 +70,23 @@
       <h2>What I Built</h2>
       <p>In order to solve the problem stated above, I used Claude AI’s scheduling feature to schedule a weekly briefing to search the internet for news, articles, and updates in four main areas:</p>
       <ul>
-        <li>Securities and Exchange Committee: enforcement actions, rule proposals and propagation</li>
+        <li>Securities and Exchange Commission: enforcement actions, rule proposals and promulgation</li>
         <li>Firms and Companies: Recent news, publications, changes, investments, and impacts of major investment management firms</li>
         <li>AI: significant AI developments in investment companies, private equity firms and hedge funds</li>
         <li>Industry: new papers, reports, or proposals relating to challenges and strategies of funds</li>
       </ul>
-      <p>I highlighted four websites important to the industry that it should search first: the SEC, The Wall Street Journal, Pitchbook, and Private Equity International.</p>
+      <p>I highlighted four websites important to the industry that it should search first: the SEC, The Wall Street Journal, PitchBook, and Private Equity International.</p>
       <p>My instruction directs Claude to double check all sources it cites; meaning it must make sure the source is accurate and linked to make sure it is accurate. Claude must also prioritize primary sources to secondary sources; I highlight what I consider primary sources and I ask it to find primary sources cited in any secondary sources it uses in the brief and read any of them to make sure the articles and the primary sources are saying the same thing. This rule is in place to provide another reviewing feature within Claude itself before I go in and review the information it found and provided was actually accurate.</p>
     </section>
 
     <section class="entry-section">
       <h2>How I Tested it</h2>
-      <p>Over the span of 5 days, I checked every link and news provided in the brief. Of 15 items, all items were fully supported by the linked source. However, some items flagged as “Could Not Verify” and not mentioned due to lack of sources were incorrectly flagged because I could find the sources with a quick google.</p>
+      <p>Over the span of 5 days, I checked every link and news provided in the brief. Of 15 items, all items were fully supported by the linked source. However, some items flagged as “Could Not Verify” and not mentioned due to lack of sources were incorrectly flagged because I could find the sources with a quick Google search.</p>
     </section>
 
     <section class="entry-section">
       <h2>What I Changed</h2>
-      <p>To address the error in the “Could Not Verify” section, I made a revision to Claude’s instructions to have it run an additional search for any items it could not verify before the final brief, and if unable to open a link, to try and find another link that lead to the same information. In the runs that have followed, I have not seen a verification issue like the previous one appear again but it is still unclear whether or not that fixed the issue or if the same problem has not come up again for Claude.</p>
+      <p>To address the error in the “Could Not Verify” section, I made a revision to Claude’s instructions to have it run an additional search for any items it could not verify before the final brief, and if unable to open a link, to try and find another link that led to the same information. In the runs that have followed, I have not seen a verification issue like the previous one appear again but it is still unclear whether or not that fixed the issue or if the same problem has not come up again for Claude.</p>
     </section>
 
     <section class="entry-section">
@@ -87,7 +96,7 @@
 
     <section class="entry-section">
       <h2>What this Shows</h2>
-      <p>This project demonstrates my ability to leverage AI to streamline the research collection phase of my job, optimizing my legal work but not replacing it I used AI to search the internet and collect the relevant information in my field and put it in one place for me to review, instead of having to go to each site myself and try and parse through it all. I was able to decrease the amount of time spent learning about relevant news in funds by using AI to compile it all in one place for me, only having to verify each AI output against the primary source and determine how it is relevant to our clients' cases specifically.</p>
+      <p>This project demonstrates my ability to leverage AI to streamline the research collection phase of my job, optimizing my legal work but not replacing it. I used AI to search the internet and collect the relevant information in my field and put it in one place for me to review, instead of having to go to each site myself and try and parse through it all. I was able to decrease the amount of time spent learning about relevant news in funds by using AI to compile it all in one place for me, only having to verify each AI output against the primary source and determine how it is relevant to our clients' cases specifically.</p>
     </section>
 
     <nav class="entry-nav">

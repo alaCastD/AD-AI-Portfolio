@@ -30,9 +30,21 @@
       </div>
 
       <figure class="visual">
-        <iframe src="https://alacastd.github.io/Book-Dragon-Lair/" title="Live preview of the Book Dragon Lair app" loading="lazy"></iframe>
-        <figcaption>Live preview of the Book Dragon Lair web app. If it doesn’t load, use the project link above.</figcaption>
+        <img src="../assets/entry3-book-dragon-lair.png" alt="Screenshot of the Book Dragon Lair app showing a book catalog" onerror="this.closest('figure').classList.add('missing')">
+        <div class="placeholder-box fallback">
+          <span class="placeholder-icon" aria-hidden="true">📚</span>
+          <strong>Screenshot coming soon</strong>
+          <span>Open the project link above to try the app.</span>
+        </div>
+        <figcaption class="with-img">The Book Dragon Lair catalog view.</figcaption>
       </figure>
+
+      <section class="glance" aria-label="At a glance">
+        <div class="glance-item"><span class="glance-label">Tools used</span><span class="glance-value">Claude Code · GitHub Pages · open-source book databases</span></div>
+        <div class="glance-item"><span class="glance-label">Skills shown</span><span class="glance-value">App development · user testing · iterating on feedback</span></div>
+        <div class="glance-item"><span class="glance-label">Testing</span><span class="glance-value">4 days of personal use plus feedback from friends and classmates</span></div>
+        <div class="glance-item todo"><span class="glance-label">Results</span><span class="glance-value">[Add a result — e.g., X books cataloged, Y testers, duplicate purchases avoided]</span></div>
+      </section>
     </section>
 
     <section class="entry-section">
@@ -57,17 +69,17 @@
 
     <section class="entry-section">
       <h2>What I Changed</h2>
-      <p>I created the app so that it could function and the user could still input information even if the user was not connected to the internet, needing to connect only when the user added a new book by scanning/typing in the ISBN. However, I had no way of knowing whether the app was actually connected to the internet based on a person’s service so I added in an offline/online toggle for the user to set it up. However, I was still running into the issue where some books just said, PENDING while waiting for internet connectivity when I knew there was internet connectivity. I had to find the reason why and update the app to make sure if a book did not appear it started it could not find instead of saying PENDING the entire time. I also added in three different background options for the user, included search by book title, and made sure to allow the Read finished by date to be changeable instead of setting the finished date to the day the user clicks Read.</p>
+      <p>I created the app so that it could function and the user could still input information even if the user was not connected to the internet, needing to connect only when the user added a new book by scanning/typing in the ISBN. However, I had no way of knowing whether the app was actually connected to the internet based on a person’s service so I added in an offline/online toggle for the user to set it up. However, I was still running into the issue where some books just said, PENDING while waiting for internet connectivity when I knew there was internet connectivity. I had to find the reason why and update the app to make sure if a book did not appear it stated it could not find instead of saying PENDING the entire time. I also added in three different background options for the user, included search by book title, and made sure to allow the Read finished by date to be changeable instead of setting the finished date to the day the user clicks Read.</p>
     </section>
 
     <section class="entry-section">
       <h2>Limits and Supervision</h2>
-      <p>The tool has many limits still, it does not allow for search by author and since it pulls from only two open source sites with book information, it may not have every version available for a book, nor may it have the correct covers that match the version of book a user has but the app does allow for the user to change the cover image to their version. The app also has very limited filtering options when searching within a user’s catalog at the moment focusing only on Title, Author, Rating, and whether it has been Read or To Be Read.</p>
+      <p>The tool has many limits still; it does not allow for search by author and since it pulls from only two open source sites with book information, it may not have every version available for a book, nor may it have the correct covers that match the version of book a user has but the app does allow for the user to change the cover image to their version. The app also has very limited filtering options when searching within a user’s catalog at the moment focusing only on Title, Author, Rating, and whether it has been Read or To Be Read.</p>
     </section>
 
     <section class="entry-section">
       <h2>What this Shows</h2>
-      <p>This app shows my ability to work within Claude Code and create a toll specifically catered to a need I have. It also shows my ability to test, receive feedback from multiple users, and implement the recommended changes to improve the functionality of the app.</p>
+      <p>This app shows my ability to work within Claude Code and create a tool specifically catered to a need I have. It also shows my ability to test, receive feedback from multiple users, and implement the recommended changes to improve the functionality of the app.</p>
     </section>
 
     <nav class="entry-nav">

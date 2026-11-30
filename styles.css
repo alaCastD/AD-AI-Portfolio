@@ -195,6 +195,76 @@ a:hover { color: var(--forest); }
 
 footer { text-align: center; padding: 30px 0 40px; color: var(--ink-soft); font-size: 0.9rem; }
 
+/* ---------- Placeholders (content still to be added) ---------- */
+.todo { outline: 2px dashed #e0c98f; outline-offset: -2px; background: #fdf8ea !important; }
+.todo .glance-value, .principle.todo p { color: #8a6d2f; font-style: italic; }
+
+/* ---------- How I Use AI ---------- */
+.approach { padding: 10px 20px 50px; }
+.principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.principle {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 22px 20px; box-shadow: 0 6px 20px rgba(79,111,90,0.06);
+}
+.principle-icon {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--seafoam); color: var(--forest); margin-bottom: 10px;
+}
+.principle:nth-child(even) .principle-icon { background: var(--sage); }
+.principle-icon svg { width: 24px; height: 24px; }
+.principle h3 { margin: 0 0 6px; font-size: 1.08rem; color: var(--forest); line-height: 1.35; }
+.principle p { margin: 0; font-size: 0.95rem; line-height: 1.6; }
+
+/* ---------- Skill tags ---------- */
+.tags { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li {
+  background: var(--sky); color: #3f7d8c; font-size: 0.78rem; font-weight: 700;
+  padding: 3px 11px; border-radius: 999px;
+}
+.t2 .tags li { background: var(--sage); color: var(--forest); }
+.t3 .tags li { background: var(--sand); color: #7a6540; }
+
+/* ---------- Resume + contact ---------- */
+.resume-link.is-pending { opacity: 0.6; cursor: default; pointer-events: none; }
+.cta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px;
+  background: linear-gradient(135deg, var(--seafoam), var(--sky));
+  border-radius: 28px; padding: 32px 36px; margin-bottom: 50px;
+}
+.cta h2 { margin: 0 0 4px; color: var(--forest); font-size: 1.6rem; }
+.cta p { margin: 0; max-width: 520px; }
+.cta-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+.cta .btn { margin-left: 0; }
+.btn-soft { background: #fff; color: var(--forest); }
+.btn-soft:hover { background: var(--sage); color: var(--forest); }
+
+/* ---------- At a glance ---------- */
+.glance {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px; margin: -14px 0 36px;
+}
+.glance-item {
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px;
+}
+.glance-label {
+  display: block; font-size: 0.75rem; font-weight: 800; letter-spacing: .1em;
+  text-transform: uppercase; color: #3f7d8c; margin-bottom: 4px;
+}
+.glance-value { font-weight: 700; font-size: 0.97rem; line-height: 1.5; color: var(--ink); }
+
+/* ---------- Screenshot slots: show fallback until the image file exists ---------- */
+.visual .fallback { display: none; }
+.visual.missing > img, .visual.missing .with-img { display: none; }
+.visual.missing .fallback { display: block; }
+.placeholder-box {
+  border: 2px dashed var(--moss); border-radius: 14px; background: var(--sand);
+  min-height: 300px; text-align: center; padding: 40px 20px;
+}
+.visual.missing .placeholder-box { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.placeholder-icon { font-size: 2.4rem; }
+.placeholder-box strong { color: var(--forest); font-size: 1.2rem; }
+.placeholder-box span { color: var(--ink-soft); }
+
 /* ---------- Mobile ---------- */
 @media (max-width: 720px) {
   body { font-size: 17px; }
@@ -206,5 +276,11 @@ footer { text-align: center; padding: 30px 0 40px; color: var(--ink-soft); font-
   .entry-section { padding: 20px 20px; }
   .btn { margin-left: 0; }
   .visual iframe { height: 560px; }
-  .nav a { margin-left: 12px; }
+  .nav a { margin-left: 10px; font-size: 0.92rem; }
+  .site-header .brand { display: none; }
+  .site-header .wrap { justify-content: flex-end; }
+  .nav a:first-child { margin-left: 0; }
+  .cta { padding: 26px 22px; }
+  .cta-actions { margin-left: 0; }
+  .glance { margin-top: -20px; }
 }
