@@ -399,3 +399,94 @@ h1, h2, h3, .brand, .section-title, .tile h3, .entry-section h2, .cta h2 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* =====================================================
+   More pastels — sunset, wildflower and meadow tones
+   ===================================================== */
+:root {
+  --lavender: #ece8f8;  --lavender-ink: #5e548e;  --lilac: #cfc6ea;
+  --peach: #fbe3d3;     --peach-ink: #8a5236;     --coral: #f4c7b5;
+  --blush: #f8e1e6;     --blush-ink: #8a4a5a;     --rose: #f2c9d3;
+  --butter: #fbf1cc;    --butter-ink: #7a6420;    --honey: #f1dc9b;
+}
+
+body {
+  background:
+    radial-gradient(1100px 500px at 8% -10%, var(--sage) 0%, transparent 60%),
+    radial-gradient(900px 480px at 100% 0%, var(--sky) 0%, transparent 55%),
+    radial-gradient(700px 420px at 85% 38%, var(--lavender) 0%, transparent 60%),
+    radial-gradient(700px 420px at 0% 70%, var(--peach) 0%, transparent 60%),
+    radial-gradient(800px 420px at 100% 95%, var(--blush) 0%, transparent 60%),
+    var(--shell);
+}
+
+/* avatar: ocean into lavender twilight */
+.avatar { background: linear-gradient(160deg, var(--seafoam) 0%, var(--ocean) 55%, var(--lilac) 100%); }
+
+/* profile pills */
+.pill.resume-link { background: var(--peach); color: var(--peach-ink); }
+
+/* principle cards: each its own pastel */
+.principle { border-top: 6px solid var(--seafoam); }
+.principle:nth-child(1) { border-top-color: var(--ocean); }
+.principle:nth-child(1) .principle-icon { background: var(--sky); color: #3f7d8c; }
+.principle:nth-child(2) { border-top-color: var(--coral); }
+.principle:nth-child(2) .principle-icon { background: var(--peach); color: var(--peach-ink); }
+.principle:nth-child(3) .principle-icon { background: var(--lavender); color: var(--lavender-ink); }
+.principle:nth-child(3) { border-top-color: var(--lilac); }
+.principle:nth-child(4) { border-top-color: var(--moss); }
+.principle:nth-child(4) .principle-icon { background: var(--sage); color: var(--forest); }
+
+/* project tiles: sunset sea, wildflower meadow, peach library */
+.t1 .tile-art { background: linear-gradient(170deg, var(--lavender) 0%, var(--sky) 45%, var(--ocean) 100%); }
+.t2 .tile-art { background: linear-gradient(170deg, var(--butter) 0%, var(--sage) 50%, var(--moss) 100%); }
+.t3 .tile-art { background: linear-gradient(170deg, var(--blush) 0%, var(--peach) 45%, var(--seafoam) 100%); }
+.tile { border-bottom: 6px solid var(--ocean); }
+.t2 { border-bottom-color: var(--honey); }
+.t3 { border-bottom-color: var(--coral); }
+.t1 .tags li:nth-child(1) { background: var(--sky); color: #3f7d8c; }
+.t1 .tags li:nth-child(2) { background: var(--lavender); color: var(--lavender-ink); }
+.t1 .tags li:nth-child(3) { background: var(--seafoam); color: var(--forest); }
+.t2 .tags li:nth-child(1) { background: var(--sage); color: var(--forest); }
+.t2 .tags li:nth-child(2) { background: var(--butter); color: var(--butter-ink); }
+.t2 .tags li:nth-child(3) { background: var(--blush); color: var(--blush-ink); }
+.t3 .tags li:nth-child(1) { background: var(--peach); color: var(--peach-ink); }
+.t3 .tags li:nth-child(2) { background: var(--lavender); color: var(--lavender-ink); }
+.t3 .tags li:nth-child(3) { background: var(--seafoam); color: var(--forest); }
+.t1 .tile-num { color: #3f7d8c; } .t2 .tile-num { color: var(--butter-ink); } .t3 .tile-num { color: var(--peach-ink); }
+
+/* section squiggles in different colors */
+#approach .section-title::after { filter: hue-rotate(200deg) saturate(1.6) brightness(1.05); }
+#entries .section-title::after { filter: hue-rotate(120deg) saturate(1.4); }
+
+/* contact card: seafoam into lavender into peach */
+.cta { background: linear-gradient(120deg, var(--seafoam) 0%, var(--lavender) 55%, var(--peach) 100%); }
+
+/* entry pages */
+.project-link { background: linear-gradient(110deg, var(--seafoam) 0%, var(--sky) 55%, var(--lavender) 100%); }
+.glance-item { border-top: 5px solid var(--ocean); }
+.glance-item:nth-child(1) { border-top-color: var(--ocean); }
+.glance-item:nth-child(2) { border-top-color: var(--lilac); }
+.glance-item:nth-child(2) .glance-label { color: var(--lavender-ink); }
+.glance-item:nth-child(3) { border-top-color: var(--moss); }
+.glance-item:nth-child(3) .glance-label { color: var(--forest); }
+.glance-item:nth-child(4) { border-top-color: var(--honey); }
+.glance-item:nth-child(4) .glance-label { color: var(--butter-ink); }
+
+/* entry sections rotate through four pastels (first section on the page is the header) */
+.entry-section:nth-of-type(4n+2) { border-left-color: var(--moss); }
+.entry-section:nth-of-type(4n+3) { border-left-color: var(--ocean); }
+.entry-section:nth-of-type(4n+4) { border-left-color: var(--coral); }
+.entry-section:nth-of-type(4n+5) { border-left-color: var(--lilac); }
+.entry-section h2::before { filter: none !important; }
+.entry-section:nth-of-type(4n+3) h2::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C5 6 3.5 13 6.5 21 14 18.5 17.5 11 12 2Z' fill='%239fc9dd'/%3E%3Cpath d='M12 5.5C10 10 8.5 14.5 6.8 20' stroke='%23fbf8f2' stroke-width='1.4' fill='none'/%3E%3C/svg%3E"); }
+.entry-section:nth-of-type(4n+4) h2::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C5 6 3.5 13 6.5 21 14 18.5 17.5 11 12 2Z' fill='%23f4c7b5'/%3E%3Cpath d='M12 5.5C10 10 8.5 14.5 6.8 20' stroke='%23fbf8f2' stroke-width='1.4' fill='none'/%3E%3C/svg%3E"); }
+.entry-section:nth-of-type(4n+5) h2::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C5 6 3.5 13 6.5 21 14 18.5 17.5 11 12 2Z' fill='%23cfc6ea'/%3E%3Cpath d='M12 5.5C10 10 8.5 14.5 6.8 20' stroke='%23fbf8f2' stroke-width='1.4' fill='none'/%3E%3C/svg%3E"); }
+.entry-section li::marker { color: var(--coral); }
+
+.entry-nav a:nth-child(1) { background: var(--lavender); color: var(--lavender-ink); }
+.entry-nav a:nth-child(2) { background: var(--peach); color: var(--peach-ink); }
+.entry-nav a:hover { filter: brightness(0.96); }
+
+/* footer: meadow fading into a soft sunset */
+.footer-inner { background: linear-gradient(180deg, #dbe8d4 0%, #e9eedd 60%, var(--peach) 140%); }
