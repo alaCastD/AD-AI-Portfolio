@@ -18,5 +18,4 @@ Placeholders show with a dashed yellow outline until replaced.
 | Resume | Upload a PDF named `assets/resume.pdf`. The "Download resume" buttons switch on automatically. |
 | Entry 1 screenshot | Upload `assets/entry1-weekly-brief.png`. It replaces the illustration automatically. |
 | Entry 3 screenshot | Upload `assets/entry3-book-dragon-lair.png`. It replaces the "coming soon" box automatically. |
-| Time saved / results | Edit the yellow "At a glance" box near the top of each page in `entries/`. |
 | Confidentiality principle | Edit the yellow card in the "How I Use AI" section of `index.html`. |
